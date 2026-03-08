@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="SHOP.CO - Your shopping cart. Review your items and proceed to checkout." />
+    <title>Your Cart - SHOP.CO</title>
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="stylesheet" href="/style.css" />
+</head>
+
+<body>
+
+    <!-- PROMO BAR -->
+    <div class="promo-bar" id="promoBar">
+        Sign up and get 20% off to your first order. <a href="#">Sign Up Now</a>
+        <button class="close-promo" id="closePromo" aria-label="Close promo">&times;</button>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container header-inner">
+            <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+            <a href="/" class="logo">SHOP.CO</a>
+            <nav class="nav-links">
+                <a href="/category.html">Shop <span class="dropdown-arrow">▾</span></a>
+                <a href="#">On Sale</a>
+                <a href="#">New Arrivals</a>
+                <a href="#">Brands</a>
+            </nav>
+            <div class="search-bar">
+                <span class="search-icon">🔍</span>
+                <input type="text" placeholder="Search for products..." />
+            </div>
+            <div class="header-actions">
+                <a href="/cart.html" aria-label="Cart">🛒<span class="cart-badge">3</span></a>
+                <a href="#" aria-label="Account">👤</a>
+            </div>
+        </div>
+        <nav class="mobile-nav" id="mobileNav">
+            <a href="/category.html">Shop</a>
+            <a href="#">On Sale</a>
+            <a href="#">New Arrivals</a>
+            <a href="#">Brands</a>
+            <input type="text" class="mobile-search" placeholder="Search for products..." />
+        </nav>
+    </header>
+
+    <!-- BREADCRUMB -->
+    <div class="container">
+        <div class="breadcrumb">
+            <a href="/">Home</a>
+            <span class="separator">›</span>
+            <span class="current">Cart</span>
+        </div>
+    </div>
+
+    <!-- CART -->
+    <section class="cart-page">
+        <div class="container">
+            <h1>Your Cart</h1>
+            <div class="cart-inner">
+                <!-- Cart Items -->
+                <div class="cart-items">
+                    <!-- Dynamically rendered from localStorage -->
+                </div>
+
+                <!-- Order Summary -->
+                <div class="order-summary">
+                    <h3>Order Summary</h3>
+                    <div class="summary-row">
+                        <span class="label">Subtotal</span>
+                        <span class="value" id="subtotal">$0</span>
+                    </div>
+                    <div class="summary-row">
+                        <span class="label">Discount (-20%)</span>
+                        <span class="value discount" id="discount">-$0</span>
+                    </div>
+                    <div class="summary-row">
+                        <span class="label">Delivery Fee</span>
+                        <span class="value" id="delivery">Free</span>
+                    </div>
+                    <div class="divider"></div>
+                    <div class="summary-total">
+                        <span>Total</span>
+                        <span id="total">$0</span>
+                    </div>
+                    <div class="promo-row">
+                        <div class="promo-wrap">
+                            <span class="promo-icon">🏷</span>
+                            <input type="text" placeholder="Add promo code" id="promoInput" />
+                        </div>
+                        <button id="promoApply">Apply</button>
+                    </div>
+                    <a href="/checkout.html" class="checkout-btn">Go to Checkout →</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="logo">SHOP.CO</div>
+                    <p>We have clothes that suits your style and which you're proud to wear. From women to men.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Twitter">𝕏</a>
+                        <a href="#" aria-label="Facebook">f</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="Github">⌘</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Features</a></li>
+                        <li><a href="#">Works</a></li>
+                        <li><a href="#">Career</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Help</h4>
+                    <ul>
+                        <li><a href="#">Customer Support</a></li>
+                        <li><a href="#">Delivery Details</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>FAQ</h4>
+                    <ul>
+                        <li><a href="#">Account</a></li>
+                        <li><a href="#">Manage Deliveries</a></li>
+                        <li><a href="#">Orders</a></li>
+                        <li><a href="#">Payments</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Free eBooks</a></li>
+                        <li><a href="#">Development Tutorial</a></li>
+                        <li><a href="#">How to - Blog</a></li>
+                        <li><a href="#">Youtube Playlist</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>SHOP.CO © 2000-2023, All Rights Reserved</p>
+                <div class="payment-icons">
+                    <span class="payment-icon">VISA</span>
+                    <span class="payment-icon">MC</span>
+                    <span class="payment-icon">PP</span>
+                    <span class="payment-icon">AP</span>
+                    <span class="payment-icon">GP</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="/main.js"></script>
+</body>
+
+</html>

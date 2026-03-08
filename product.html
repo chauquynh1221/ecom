@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="SHOP.CO - Product Details. View product information, reviews, and styling options." />
+    <title>One Life Graphic T-Shirt - SHOP.CO</title>
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="stylesheet" href="/style.css" />
+</head>
+
+<body>
+
+    <!-- PROMO BAR -->
+    <div class="promo-bar" id="promoBar">
+        Sign up and get 20% off to your first order. <a href="#">Sign Up Now</a>
+        <button class="close-promo" id="closePromo" aria-label="Close promo">&times;</button>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container header-inner">
+            <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+            <a href="/" class="logo">SHOP.CO</a>
+            <nav class="nav-links">
+                <a href="/category.html">Shop <span class="dropdown-arrow">▾</span></a>
+                <a href="#">On Sale</a>
+                <a href="#">New Arrivals</a>
+                <a href="#">Brands</a>
+            </nav>
+            <div class="search-bar">
+                <span class="search-icon">🔍</span>
+                <input type="text" placeholder="Search for products..." />
+            </div>
+            <div class="header-actions">
+                <a href="/cart.html" aria-label="Cart">🛒<span class="cart-badge">3</span></a>
+                <a href="#" aria-label="Account">👤</a>
+            </div>
+        </div>
+        <nav class="mobile-nav" id="mobileNav">
+            <a href="/category.html">Shop</a>
+            <a href="#">On Sale</a>
+            <a href="#">New Arrivals</a>
+            <a href="#">Brands</a>
+            <input type="text" class="mobile-search" placeholder="Search for products..." />
+        </nav>
+    </header>
+
+    <!-- BREADCRUMB -->
+    <div class="container">
+        <div class="breadcrumb">
+            <a href="/">Home</a>
+            <span class="separator">›</span>
+            <a href="/category.html">Shop</a>
+            <span class="separator">›</span>
+            <a href="/category.html">Men</a>
+            <span class="separator">›</span>
+            <span class="current">T-Shirts</span>
+        </div>
+    </div>
+
+    <!-- PRODUCT DETAIL -->
+    <section class="product-detail">
+        <div class="container product-detail-inner">
+            <!-- Gallery -->
+            <div class="product-gallery">
+                <div class="product-thumbs">
+                    <div class="product-thumb active" data-img="/images/product1.png">
+                        <img src="/images/product1.png" alt="Thumb 1" />
+                    </div>
+                    <div class="product-thumb" data-img="/images/product2.png">
+                        <img src="/images/product2.png" alt="Thumb 2" />
+                    </div>
+                    <div class="product-thumb" data-img="/images/product3.png">
+                        <img src="/images/product3.png" alt="Thumb 3" />
+                    </div>
+                </div>
+                <div class="product-main-image">
+                    <img id="mainProductImage" src="/images/product1.png" alt="One Life Graphic T-Shirt" />
+                </div>
+            </div>
+
+            <!-- Info -->
+            <div class="product-info">
+                <h1>One Life Graphic T-Shirt</h1>
+                <div class="product-rating">
+                    <span class="stars">★★★★★</span>
+                    <span class="rating-text">4.5/5</span>
+                </div>
+                <div class="product-pricing">
+                    <span class="price-current">$260</span>
+                    <span class="price-original">$300</span>
+                    <span class="discount-badge">-40%</span>
+                </div>
+                <p class="product-desc">This graphic t-shirt which is perfect for any occasion. Crafted from a soft and
+                    breathable fabric, it offers superior comfort and style.</p>
+
+                <div class="color-selector">
+                    <label>Select Colors</label>
+                    <div class="color-options">
+                        <div class="color-option active" style="background:#4F4631;" data-color="olive"></div>
+                        <div class="color-option" style="background:#314F4A;" data-color="teal"></div>
+                        <div class="color-option" style="background:#31344F;" data-color="navy"></div>
+                    </div>
+                </div>
+
+                <div class="size-selector">
+                    <label>Choose Size</label>
+                    <div class="size-options">
+                        <span class="size-option" data-size="S">Small</span>
+                        <span class="size-option" data-size="M">Medium</span>
+                        <span class="size-option active" data-size="L">Large</span>
+                        <span class="size-option" data-size="XL">X-Large</span>
+                    </div>
+                </div>
+
+                <div class="product-actions">
+                    <div class="quantity-selector">
+                        <button class="qty-minus" aria-label="Decrease">−</button>
+                        <span class="qty-value">1</span>
+                        <button class="qty-plus" aria-label="Increase">+</button>
+                    </div>
+                    <button class="btn btn-primary">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCT TABS -->
+    <section class="product-tabs">
+        <div class="container">
+            <div class="tab-headers">
+                <button class="tab-header" data-tab="details">Product Details</button>
+                <button class="tab-header active" data-tab="reviews">Rating & Reviews</button>
+                <button class="tab-header" data-tab="faqs">FAQs</button>
+            </div>
+            <div class="tab-content">
+                <!-- Details Tab -->
+                <div class="tab-panel" id="details">
+                    <p style="color:rgba(0,0,0,0.6);line-height:1.8;">
+                        This graphic t-shirt is crafted from premium 100% organic cotton for maximum comfort and
+                        durability. Features a unique, eye-catching graphic print that makes a statement. Machine
+                        washable and retains its shape and color after multiple washes. Available in multiple colors and
+                        sizes to suit your style preferences.
+                    </p>
+                </div>
+
+                <!-- Reviews Tab -->
+                <div class="tab-panel active" id="reviews">
+                    <div class="reviews-header">
+                        <h3>All Reviews <span style="color:rgba(0,0,0,0.4);font-weight:400;">(451)</span></h3>
+                        <div style="display:flex;gap:12px;align-items:center;">
+                            <select class="sort-select">
+                                <option>Latest</option>
+                                <option>Highest Rating</option>
+                                <option>Lowest Rating</option>
+                            </select>
+                            <button class="btn btn-primary btn-sm">Write a Review</button>
+                        </div>
+                    </div>
+                    <div class="reviews-grid">
+                        <div class="review-card">
+                            <div class="stars">★★★★★</div>
+                            <div class="review-author">Samantha D. <span class="verified-badge">✓</span></div>
+                            <p class="review-text">"I absolutely love this t-shirt! The design is unique and the fabric
+                                feels so comfortable. As a fellow designer, I appreciate the attention to detail. It's
+                                become my favorite go-to shirt."</p>
+                            <div class="review-date">Posted on August 14, 2023</div>
+                        </div>
+                        <div class="review-card">
+                            <div class="stars">★★★★</div>
+                            <div class="review-author">Alex M. <span class="verified-badge">✓</span></div>
+                            <p class="review-text">"The t-shirt exceeded my expectations! The colors are vibrant and the
+                                print quality is top-notch. Being a t-shirt enthusiast, I can confidently say this is
+                                one of the best I've owned."</p>
+                            <div class="review-date">Posted on August 15, 2023</div>
+                        </div>
+                        <div class="review-card">
+                            <div class="stars">★★★★★</div>
+                            <div class="review-author">Ethan R. <span class="verified-badge">✓</span></div>
+                            <p class="review-text">"This t-shirt is a must-have for anyone who appreciates good design.
+                                The fabric is soft, the fit is perfect, and the graphic adds a stylish touch to any
+                                outfit."</p>
+                            <div class="review-date">Posted on August 16, 2023</div>
+                        </div>
+                        <div class="review-card">
+                            <div class="stars">★★★★★</div>
+                            <div class="review-author">Olivia P. <span class="verified-badge">✓</span></div>
+                            <p class="review-text">"As a fashion enthusiast, I'm always on the lookout for unique
+                                pieces. This graphic t-shirt not only caught my eye but also became my go-to when I want
+                                to make a statement."</p>
+                            <div class="review-date">Posted on August 17, 2023</div>
+                        </div>
+                        <div class="review-card">
+                            <div class="stars">★★★★</div>
+                            <div class="review-author">Liam K. <span class="verified-badge">✓</span></div>
+                            <p class="review-text">"This t-shirt is a great addition to my wardrobe. The material is
+                                premium and the design is something that always draws compliments. Highly recommended!"
+                            </p>
+                            <div class="review-date">Posted on August 18, 2023</div>
+                        </div>
+                        <div class="review-card">
+                            <div class="stars">★★★★★</div>
+                            <div class="review-author">Ava H. <span class="verified-badge">✓</span></div>
+                            <p class="review-text">"I'm impressed by the quality of this t-shirt. It's comfortable,
+                                stylish, and versatile. Perfect for casual outings or even dressed-up occasions with the
+                                right accessories."</p>
+                            <div class="review-date">Posted on August 19, 2023</div>
+                        </div>
+                    </div>
+                    <div style="text-align:center;margin-top:32px;">
+                        <button class="btn btn-outline">Load More Reviews</button>
+                    </div>
+                </div>
+
+                <!-- FAQs Tab -->
+                <div class="tab-panel" id="faqs">
+                    <div style="max-width:700px;">
+                        <details style="border-bottom:1px solid rgba(0,0,0,0.1);padding:20px 0;">
+                            <summary style="font-weight:600;font-size:18px;cursor:pointer;">What fabric is this t-shirt
+                                made of?</summary>
+                            <p style="margin-top:12px;color:rgba(0,0,0,0.6);line-height:1.7;">The t-shirt is made from
+                                100% premium organic cotton, ensuring comfort and breathability throughout the day.</p>
+                        </details>
+                        <details style="border-bottom:1px solid rgba(0,0,0,0.1);padding:20px 0;">
+                            <summary style="font-weight:600;font-size:18px;cursor:pointer;">How should I wash this
+                                t-shirt?</summary>
+                            <p style="margin-top:12px;color:rgba(0,0,0,0.6);line-height:1.7;">Machine wash cold with
+                                similar colors. Do not bleach. Tumble dry low or hang dry. Iron on low heat if needed.
+                            </p>
+                        </details>
+                        <details style="border-bottom:1px solid rgba(0,0,0,0.1);padding:20px 0;">
+                            <summary style="font-weight:600;font-size:18px;cursor:pointer;">Does this t-shirt run true
+                                to size?</summary>
+                            <p style="margin-top:12px;color:rgba(0,0,0,0.6);line-height:1.7;">Yes, this t-shirt is true
+                                to size. We recommend checking our size guide for the best fit.</p>
+                        </details>
+                        <details style="border-bottom:1px solid rgba(0,0,0,0.1);padding:20px 0;">
+                            <summary style="font-weight:600;font-size:18px;cursor:pointer;">Can I return or exchange
+                                this item?</summary>
+                            <p style="margin-top:12px;color:rgba(0,0,0,0.6);line-height:1.7;">We offer a 30-day return
+                                policy for all unworn items in their original packaging. Exchanges are also available.
+                            </p>
+                        </details>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- YOU MIGHT ALSO LIKE -->
+    <section class="products-section">
+        <div class="container">
+            <h2 class="section-title">You Might Also Like</h2>
+            <div class="products-grid">
+                <a href="/product.html" class="product-card">
+                    <div class="product-card-image"><img src="/images/product2.png" alt="Polo with Contast Trims" />
+                    </div>
+                    <div class="product-card-info">
+                        <div class="product-card-name">Polo with Contrast Trims</div>
+                        <div class="product-card-rating"><span class="stars">★★★★</span><span
+                                class="rating-text">4.0/5</span></div>
+                        <div class="product-card-price"><span class="price-current">$212</span><span
+                                class="price-original">$242</span><span class="discount-badge">-20%</span></div>
+                    </div>
+                </a>
+                <a href="/product.html" class="product-card">
+                    <div class="product-card-image"><img src="/images/product3.png" alt="Gradient Graphic T-shirt" />
+                    </div>
+                    <div class="product-card-info">
+                        <div class="product-card-name">Gradient Graphic T-shirt</div>
+                        <div class="product-card-rating"><span class="stars">★★★★</span><span
+                                class="rating-text">3.5/5</span></div>
+                        <div class="product-card-price"><span class="price-current">$145</span></div>
+                    </div>
+                </a>
+                <a href="/product.html" class="product-card">
+                    <div class="product-card-image"><img src="/images/product4.png" alt="Polo with Tipping Details" />
+                    </div>
+                    <div class="product-card-info">
+                        <div class="product-card-name">Polo with Tipping Details</div>
+                        <div class="product-card-rating"><span class="stars">★★★★★</span><span
+                                class="rating-text">4.5/5</span></div>
+                        <div class="product-card-price"><span class="price-current">$180</span></div>
+                    </div>
+                </a>
+                <a href="/product.html" class="product-card">
+                    <div class="product-card-image"><img src="/images/product1.png" alt="Black Striped T-shirt" /></div>
+                    <div class="product-card-info">
+                        <div class="product-card-name">Black Striped T-shirt</div>
+                        <div class="product-card-rating"><span class="stars">★★★★★</span><span
+                                class="rating-text">5.0/5</span></div>
+                        <div class="product-card-price"><span class="price-current">$120</span><span
+                                class="price-original">$150</span><span class="discount-badge">-30%</span></div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="logo">SHOP.CO</div>
+                    <p>We have clothes that suits your style and which you're proud to wear. From women to men.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Twitter">𝕏</a>
+                        <a href="#" aria-label="Facebook">f</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="Github">⌘</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Features</a></li>
+                        <li><a href="#">Works</a></li>
+                        <li><a href="#">Career</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Help</h4>
+                    <ul>
+                        <li><a href="#">Customer Support</a></li>
+                        <li><a href="#">Delivery Details</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>FAQ</h4>
+                    <ul>
+                        <li><a href="#">Account</a></li>
+                        <li><a href="#">Manage Deliveries</a></li>
+                        <li><a href="#">Orders</a></li>
+                        <li><a href="#">Payments</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Free eBooks</a></li>
+                        <li><a href="#">Development Tutorial</a></li>
+                        <li><a href="#">How to - Blog</a></li>
+                        <li><a href="#">Youtube Playlist</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>SHOP.CO © 2000-2023, All Rights Reserved</p>
+                <div class="payment-icons">
+                    <span class="payment-icon">VISA</span>
+                    <span class="payment-icon">MC</span>
+                    <span class="payment-icon">PP</span>
+                    <span class="payment-icon">AP</span>
+                    <span class="payment-icon">GP</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="/main.js"></script>
+</body>
+
+</html>

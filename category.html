@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="SHOP.CO - Browse our curated collection of casual fashion. Filter by style, size, color, and price." />
+    <title>Casual - SHOP.CO</title>
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="stylesheet" href="/style.css" />
+</head>
+
+<body>
+
+    <!-- PROMO BAR -->
+    <div class="promo-bar" id="promoBar">
+        Sign up and get 20% off to your first order. <a href="#">Sign Up Now</a>
+        <button class="close-promo" id="closePromo" aria-label="Close promo">&times;</button>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container header-inner">
+            <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+            <a href="/" class="logo">SHOP.CO</a>
+            <nav class="nav-links">
+                <a href="/category.html">Shop <span class="dropdown-arrow">▾</span></a>
+                <a href="#">On Sale</a>
+                <a href="#">New Arrivals</a>
+                <a href="#">Brands</a>
+            </nav>
+            <div class="search-bar">
+                <span class="search-icon">🔍</span>
+                <input type="text" placeholder="Search for products..." />
+            </div>
+            <div class="header-actions">
+                <a href="/cart.html" aria-label="Cart">🛒<span class="cart-badge">3</span></a>
+                <a href="#" aria-label="Account">👤</a>
+            </div>
+        </div>
+        <nav class="mobile-nav" id="mobileNav">
+            <a href="/category.html">Shop</a>
+            <a href="#">On Sale</a>
+            <a href="#">New Arrivals</a>
+            <a href="#">Brands</a>
+            <input type="text" class="mobile-search" placeholder="Search for products..." />
+        </nav>
+    </header>
+
+    <!-- BREADCRUMB -->
+    <div class="container">
+        <div class="breadcrumb">
+            <a href="/">Home</a>
+            <span class="separator">›</span>
+            <span class="current">Casual</span>
+        </div>
+    </div>
+
+    <!-- CATEGORY PAGE -->
+    <!-- Filter Overlay (mobile) -->
+    <div class="filter-overlay" id="filterOverlay"></div>
+
+    <section class="category-page">
+        <div class="container category-inner">
+            <!-- Sidebar Filters -->
+            <aside class="filters-sidebar" id="filtersSidebar">
+                <div class="filter-section open">
+                    <h4>Filters</h4>
+                </div>
+
+                <div class="filter-section open">
+                    <h4>Category</h4>
+                    <div class="filter-item"><span>T-Shirts</span> <span>›</span></div>
+                    <div class="filter-item"><span>Shorts</span> <span>›</span></div>
+                    <div class="filter-item"><span>Shirts</span> <span>›</span></div>
+                    <div class="filter-item"><span>Hoodie</span> <span>›</span></div>
+                    <div class="filter-item"><span>Jeans</span> <span>›</span></div>
+                </div>
+
+                <div class="filter-section open">
+                    <h4>Price</h4>
+                    <div class="price-range">
+                        <input type="range" min="50" max="500" value="500" id="priceRange" />
+                        <div class="price-range-labels">
+                            <span>$50</span>
+                            <span id="priceValue">$500</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="filter-section open">
+                    <h4>Colors</h4>
+                    <div class="colors-grid">
+                        <div class="color-filter" style="background:#00C12B;"></div>
+                        <div class="color-filter" style="background:#F50606;"></div>
+                        <div class="color-filter" style="background:#F5DD06;"></div>
+                        <div class="color-filter" style="background:#F57906;"></div>
+                        <div class="color-filter" style="background:#06CAF5;"></div>
+                        <div class="color-filter" style="background:#063AF5;"></div>
+                        <div class="color-filter" style="background:#7D06F5;"></div>
+                        <div class="color-filter" style="background:#F506A4;"></div>
+                        <div class="color-filter" style="background:#FFFFFF;border:1px solid #ccc;"></div>
+                        <div class="color-filter" style="background:#000000;"></div>
+                    </div>
+                </div>
+
+                <div class="filter-section open">
+                    <h4>Size</h4>
+                    <div class="sizes-grid">
+                        <span class="size-filter">XX-Small</span>
+                        <span class="size-filter">X-Small</span>
+                        <span class="size-filter">Small</span>
+                        <span class="size-filter">Medium</span>
+                        <span class="size-filter">Large</span>
+                        <span class="size-filter">X-Large</span>
+                        <span class="size-filter">XX-Large</span>
+                        <span class="size-filter">3X-Large</span>
+                        <span class="size-filter">4X-Large</span>
+                    </div>
+                </div>
+
+                <div class="filter-section open">
+                    <h4>Dress Style</h4>
+                    <div class="filter-item"><span>Casual</span> <span>›</span></div>
+                    <div class="filter-item"><span>Formal</span> <span>›</span></div>
+                    <div class="filter-item"><span>Party</span> <span>›</span></div>
+                    <div class="filter-item"><span>Gym</span> <span>›</span></div>
+                </div>
+
+                <button class="filter-apply">Apply Filter</button>
+            </aside>
+
+            <!-- Products -->
+            <div class="category-products">
+                <div class="category-products-header">
+                    <h2>Casual</h2>
+                    <div style="display:flex;align-items:center;gap:12px;">
+                        <span class="results-count">Showing 1-10 of 100 Products</span>
+                        <button class="filter-toggle-mobile" id="filterToggle">☰ Filters</button>
+                        <select class="sort-select">
+                            <option>Most Popular</option>
+                            <option>Newest</option>
+                            <option>Price: Low to High</option>
+                            <option>Price: High to Low</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="category-grid">
+                    <a href="/product.html" class="product-card">
+                        <div class="product-card-image"><img src="/images/product1.png"
+                                alt="Gradient Graphic T-shirt" /></div>
+                        <div class="product-card-info">
+                            <div class="product-card-name">Gradient Graphic T-shirt</div>
+                            <div class="product-card-rating"><span class="stars">★★★★</span><span
+                                    class="rating-text">3.5/5</span></div>
+                            <div class="product-card-price"><span class="price-current">$145</span></div>
+                        </div>
+                    </a>
+                    <a href="/product.html" class="product-card">
+                        <div class="product-card-image"><img src="/images/product2.png"
+                                alt="Polo with Tipping Details" /></div>
+                        <div class="product-card-info">
+                            <div class="product-card-name">Polo with Tipping Details</div>
+                            <div class="product-card-rating"><span class="stars">★★★★★</span><span
+                                    class="rating-text">4.5/5</span></div>
+                            <div class="product-card-price"><span class="price-current">$180</span></div>
+                        </div>
+                    </a>
+                    <a href="/product.html" class="product-card">
+                        <div class="product-card-image"><img src="/images/product3.png" alt="Black Striped T-shirt" />
+                        </div>
+                        <div class="product-card-info">
+                            <div class="product-card-name">Black Striped T-shirt</div>
+                            <div class="product-card-rating"><span class="stars">★★★★★</span><span
+                                    class="rating-text">5.0/5</span></div>
+                            <div class="product-card-price"><span class="price-current">$120</span><span
+                                    class="price-original">$150</span><span class="discount-badge">-30%</span></div>
+                        </div>
+                    </a>
+                    <a href="/product.html" class="product-card">
+                        <div class="product-card-image"><img src="/images/product4.png" alt="Skinny Fit Jeans" /></div>
+                        <div class="product-card-info">
+                            <div class="product-card-name">Skinny Fit Jeans</div>
+                            <div class="product-card-rating"><span class="stars">★★★★</span><span
+                                    class="rating-text">3.5/5</span></div>
+                            <div class="product-card-price"><span class="price-current">$240</span><span
+                                    class="price-original">$260</span><span class="discount-badge">-20%</span></div>
+                        </div>
+                    </a>
+                    <a href="/product.html" class="product-card">
+                        <div class="product-card-image"><img src="/images/product1.png" alt="Checkered Shirt" /></div>
+                        <div class="product-card-info">
+                            <div class="product-card-name">Checkered Shirt</div>
+                            <div class="product-card-rating"><span class="stars">★★★★★</span><span
+                                    class="rating-text">4.5/5</span></div>
+                            <div class="product-card-price"><span class="price-current">$180</span></div>
+                        </div>
+                    </a>
+                    <a href="/product.html" class="product-card">
+                        <div class="product-card-image"><img src="/images/product3.png" alt="Sleeve Striped T-shirt" />
+                        </div>
+                        <div class="product-card-info">
+                            <div class="product-card-name">Sleeve Striped T-shirt</div>
+                            <div class="product-card-rating"><span class="stars">★★★★★</span><span
+                                    class="rating-text">4.5/5</span></div>
+                            <div class="product-card-price"><span class="price-current">$130</span><span
+                                    class="price-original">$160</span><span class="discount-badge">-30%</span></div>
+                        </div>
+                    </a>
+                    <a href="/product.html" class="product-card">
+                        <div class="product-card-image"><img src="/images/product2.png" alt="Vertical Striped Shirt" />
+                        </div>
+                        <div class="product-card-info">
+                            <div class="product-card-name">Vertical Striped Shirt</div>
+                            <div class="product-card-rating"><span class="stars">★★★★★</span><span
+                                    class="rating-text">5.0/5</span></div>
+                            <div class="product-card-price"><span class="price-current">$212</span><span
+                                    class="price-original">$232</span><span class="discount-badge">-20%</span></div>
+                        </div>
+                    </a>
+                    <a href="/product.html" class="product-card">
+                        <div class="product-card-image"><img src="/images/product4.png" alt="Courage Graphic T-shirt" />
+                        </div>
+                        <div class="product-card-info">
+                            <div class="product-card-name">Courage Graphic T-shirt</div>
+                            <div class="product-card-rating"><span class="stars">★★★★</span><span
+                                    class="rating-text">4.0/5</span></div>
+                            <div class="product-card-price"><span class="price-current">$145</span></div>
+                        </div>
+                    </a>
+                    <a href="/product.html" class="product-card">
+                        <div class="product-card-image"><img src="/images/product1.png"
+                                alt="Loose Fit Bermuda Shorts" /></div>
+                        <div class="product-card-info">
+                            <div class="product-card-name">Loose Fit Bermuda Shorts</div>
+                            <div class="product-card-rating"><span class="stars">★★★</span><span
+                                    class="rating-text">3.0/5</span></div>
+                            <div class="product-card-price"><span class="price-current">$80</span></div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Pagination -->
+                <div class="pagination">
+                    <a href="#" class="prev">← Previous</a>
+                    <a href="#" class="active">1</a>
+                    <a href="#">2</a>
+                    <a href="#">3</a>
+                    <span>...</span>
+                    <a href="#">8</a>
+                    <a href="#">9</a>
+                    <a href="#">10</a>
+                    <a href="#" class="next">Next →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="logo">SHOP.CO</div>
+                    <p>We have clothes that suits your style and which you're proud to wear. From women to men.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Twitter">𝕏</a>
+                        <a href="#" aria-label="Facebook">f</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="Github">⌘</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Features</a></li>
+                        <li><a href="#">Works</a></li>
+                        <li><a href="#">Career</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Help</h4>
+                    <ul>
+                        <li><a href="#">Customer Support</a></li>
+                        <li><a href="#">Delivery Details</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>FAQ</h4>
+                    <ul>
+                        <li><a href="#">Account</a></li>
+                        <li><a href="#">Manage Deliveries</a></li>
+                        <li><a href="#">Orders</a></li>
+                        <li><a href="#">Payments</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Free eBooks</a></li>
+                        <li><a href="#">Development Tutorial</a></li>
+                        <li><a href="#">How to - Blog</a></li>
+                        <li><a href="#">Youtube Playlist</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>SHOP.CO © 2000-2023, All Rights Reserved</p>
+                <div class="payment-icons">
+                    <span class="payment-icon">VISA</span>
+                    <span class="payment-icon">MC</span>
+                    <span class="payment-icon">PP</span>
+                    <span class="payment-icon">AP</span>
+                    <span class="payment-icon">GP</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="/main.js"></script>
+</body>
+
+</html>

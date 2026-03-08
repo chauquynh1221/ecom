@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Your saved items at SHOP.CO. View and manage your wishlist." />
+    <title>My Wishlist - SHOP.CO</title>
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="stylesheet" href="/style.css" />
+</head>
+
+<body>
+
+    <!-- PROMO BAR -->
+    <div class="promo-bar" id="promoBar">
+        Sign up and get 20% off to your first order. <a href="#">Sign Up Now</a>
+        <button class="close-promo" id="closePromo" aria-label="Close promo">&times;</button>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container header-inner">
+            <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+            <a href="/" class="logo">SHOP.CO</a>
+            <nav class="nav-links">
+                <a href="/category.html">Shop <span class="dropdown-arrow">▾</span></a>
+                <a href="#">On Sale</a>
+                <a href="#">New Arrivals</a>
+                <a href="#">Brands</a>
+            </nav>
+            <div class="search-bar">
+                <span class="search-icon">🔍</span>
+                <input type="text" placeholder="Search for products..." />
+            </div>
+            <div class="header-actions">
+                <a href="/cart.html" aria-label="Cart">🛒<span class="cart-badge">0</span></a>
+                <a href="/login.html" aria-label="Account">👤</a>
+            </div>
+        </div>
+        <nav class="mobile-nav" id="mobileNav">
+            <a href="/category.html">Shop</a>
+            <a href="#">On Sale</a>
+            <a href="#">New Arrivals</a>
+            <a href="#">Brands</a>
+        </nav>
+    </header>
+
+    <!-- BREADCRUMB -->
+    <div class="container">
+        <div class="breadcrumb">
+            <a href="/">Home</a>
+            <span class="separator">›</span>
+            <span class="current">My Wishlist</span>
+        </div>
+    </div>
+
+    <!-- WISHLIST -->
+    <section class="wishlist-section">
+        <div class="container">
+            <div class="wishlist-header">
+                <h1>My Wishlist</h1>
+                <span class="wishlist-count" id="wishlistCount">0 items</span>
+            </div>
+
+            <div class="wishlist-grid" id="wishlistGrid">
+                <!-- Dynamically rendered -->
+            </div>
+
+            <!-- EMPTY STATE -->
+            <div class="empty-state" id="wishlistEmpty" style="display:none;">
+                <div class="empty-state-icon">♥</div>
+                <h2>Your Wishlist is Empty</h2>
+                <p>Save your favorite items here to buy them later or share with friends.</p>
+                <a href="/category.html" class="btn btn-primary">Start Shopping</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="logo">SHOP.CO</div>
+                    <p>We have clothes that suits your style and which you're proud to wear. From women to men.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Twitter">𝕏</a>
+                        <a href="#" aria-label="Facebook">f</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="Github">⌘</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Features</a></li>
+                        <li><a href="#">Works</a></li>
+                        <li><a href="#">Career</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Help</h4>
+                    <ul>
+                        <li><a href="#">Customer Support</a></li>
+                        <li><a href="#">Delivery Details</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>FAQ</h4>
+                    <ul>
+                        <li><a href="#">Account</a></li>
+                        <li><a href="#">Manage Deliveries</a></li>
+                        <li><a href="#">Orders</a></li>
+                        <li><a href="#">Payments</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Free eBooks</a></li>
+                        <li><a href="#">Development Tutorial</a></li>
+                        <li><a href="#">How to - Blog</a></li>
+                        <li><a href="#">Youtube Playlist</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>SHOP.CO © 2000-2026, All Rights Reserved</p>
+                <div class="payment-icons">
+                    <span class="payment-icon">VISA</span>
+                    <span class="payment-icon">MC</span>
+                    <span class="payment-icon">PP</span>
+                    <span class="payment-icon">AP</span>
+                    <span class="payment-icon">GP</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="/main.js"></script>
+</body>
+
+</html>
